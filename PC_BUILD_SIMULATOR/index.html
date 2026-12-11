@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PC Build Simulator V8 - Simulador de armado y cotización.">
+  <title>PC Build Simulator V8 | BUILDSIM</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">PC</div>
+        <div>
+          <div class="brand-name">BUILD<span>SIM</span></div>
+          <div class="brand-subtitle">MOD-603 HARDWARE</div>
+        </div>
+      </div>
+
+      <div class="sidebar-label">MENÚ PRINCIPAL</div>
+      <nav class="main-nav" aria-label="Menú principal">
+        <button class="nav-link active" data-view="home"><span class="nav-icon">⌂</span>Inicio</button>
+        <button class="nav-link" data-view="components"><span class="nav-icon">▦</span>Componentes</button>
+        <button class="nav-link" data-view="compatibility"><span class="nav-icon">✓</span>Compatibilidad</button>
+        <button class="nav-link" data-view="assembly"><span class="nav-icon">⚙</span>Ensamblaje 3D</button>
+        <button class="nav-link" data-view="result"><span class="nav-icon">▣</span>Resultado final</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="status-line"><span class="status-dot"></span><span>Simulador activo</span></div>
+        <div class="sidebar-meta">PROYECTO FINAL MOD-603</div>
+        <div class="sidebar-meta">Armado de equipos de computación</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menú">☰</button>
+          <div>
+            <div class="eyebrow">PROYECTO FINAL / MOD-603</div>
+            <h1 id="pageTitle">Panel principal</h1>
+          </div>
+        </div>
+        <div class="topbar-status"><span class="status-dot"></span> SIMULADOR LOCAL</div>
+      </header>
+
+      <section id="appContent" class="page-content" aria-live="polite"></section>
+
+      <footer class="footer">PC BUILD SIMULATOR © 2026 <span>|</span> PROYECTO FINAL MOD-603</footer>
+    </main>
+  </div>
+
+  <section id="printQuote" aria-label="Proforma de cotización"></section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Three.js y controles orbitales para el modelo 3D -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+  <!-- Lógica del simulador. Mantener este orden de carga. -->
+  <script src="js/data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/compatibility.js"></script>
+  <script src="js/scene3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
